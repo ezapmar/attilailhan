@@ -69,7 +69,7 @@ Photo rule from the owner the same day, for anything added from then on: a perio
 
 ## attilailhan: present-day check of the other 25 Paris places, 14 December 2026
 
-The 26 shared places carry the Kaptan results above.
+The 26 shared places carry the Kaptan results above. Published the same day, version `6705da4a-abf3-404b-bd52-e3e4978c29ef`; the live page and all 127 photo files matched the local copies.
 
 | Place | Status | What is there now | Basis |
 |---|---|---|---|
