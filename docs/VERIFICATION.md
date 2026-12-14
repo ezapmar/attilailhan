@@ -39,3 +39,30 @@ Also aligned with Kaptan: "mısraımı" (Asor) and "sacré-coeur'de". The text T
 - The 1948 terrace (`capoulade1` to `3`) has no café name in the archive. Café Capoulade, 63 boulevard Saint-Michel, is our identification, from the mirrored awning text and the Panthéon behind it.
 - `cyrano1` and `cyrano2` (1965) show the Café Cyrano sign beside the Moulin Rouge, so the café existed in the years of "Biraz Paris".
 - Well-known street photographers (Doisneau, Ronis) are in copyright: link, never embed.
+
+## Kaptan: present-day check, 14 December 2026
+
+Each place was checked on Google Maps and Street View that day. Not published yet.
+
+| Place | Status | What is there now | Basis |
+|---|---|---|---|
+| Au Vieux Châtelet | open | same café, 1 place du Châtelet | Maps listing, active |
+| Julien | open | Bouillon Julien, 16 rue du Faubourg Saint-Denis | Maps listing, active |
+| La Samaritaine | open | department store | Maps listing |
+| Café de l'Écluse | gone | Wine O'Clock, bar and tapas, 15 quai des Grands-Augustins | Maps; Street View May 2025 |
+| Dupont | gone | Kilo Shop (second-hand clothes) at 25 boulevard Saint-Michel, the strongest candidate address | Maps; Street View July 2026 |
+| Tout-Va-Bien | gone | Monoprix at 15 boulevard Saint-Denis | Street View April 2026 |
+| Marivaux cinema | gone | restaurant Le Gramont at 15 boulevard des Italiens | Maps; Street View 2026 |
+| Renault, Île Seguin | gone | La Seine Musicale (opened 2017) on the island | Maps |
+| Streets, squares, stations, churches, tower, river | exist | unchanged in kind; Montmartre station is Grands Boulevards, Luxembourg is an RER B station, Austerlitz is under renovation until 2027 | Maps |
+
+Not confirmed, so left out of the site: the October 2026 opening of the art centre on the upstream tip of Île Seguin (press only), and whether work has started on the Saint-Vincent-de-Paul entrance block.
+
+Photo rule from the owner the same day, for anything added from then on: a period photo must be from 1951 or earlier and show the place itself. Pictures already on the site stay as they are.
+
+- Added period photos: `seine0` (Pont Neuf and the Seine, Albert Tucker, c. 1948, State Library Victoria) and `eiffel0` (a couple at the foot of the tower, 1950, Kyytinen collection, Finnish Heritage Agency).
+- Added present-day photos, 2015 to 2026, all of the place itself: 18 cards. List, licences and crops in `~/projects/kaptan/docs/street-photos.json`.
+- No free present-day photo was found of the Au Vieux Châtelet front. The Commons pictures of the square do not show it clearly.
+- Closed places get text only, as asked.
+- Looked at and rejected under the rule: Willy Pragher's Paris series (30 June and 1 July 1955: Concorde fountains at night, Porte Saint-Denis, Tour Saint-Jacques, the quays); Van de Poll 1948 at the railings of the Jardin du Luxembourg (the garden, not the station); Emmy Andriesse 1951 student on a terrace (place unknown); rue Norvins "1950s" (year unknown).
+- Commons text search was often too busy; category listings worked.
