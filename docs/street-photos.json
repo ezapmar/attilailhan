@@ -375,5 +375,707 @@
    "top_pct": 0,
    "width_pct": 100
   }
+ },
+ "montmartre2": {
+  "commons_title": "File:Station Grands Boulevards Métro Paris - Paris II (FR75) - 2026-01-21 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Station_Grands_Boulevards_M%C3%A9tro_Paris_-_Paris_II_(FR75)_-_2026-01-21_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-01-21",
+  "author": "Chabe01",
+  "description": "Station Grands Boulevards du métro de Paris, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "lafayette1": {
+  "commons_title": "File:Rue La Fayette avec perspective sur l’Opéra Garnier (Paris IXe).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_La_Fayette_avec_perspective_sur_l%E2%80%99Op%C3%A9ra_Garnier_(Paris_IXe).jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2023-04-12",
+  "author": "Raphiesolis",
+  "description": "rue La Fayette",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 4,
+   "width_pct": 100
+  }
+ },
+ "luxembourg1": {
+  "commons_title": "File:Gare Luxembourg - Paris VI (FR75) - 2026-01-14 - 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gare_Luxembourg_-_Paris_VI_(FR75)_-_2026-01-14_-_10.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-01-14",
+  "author": "Chabe01",
+  "description": "Gare du Luxembourg, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "stmichel2": {
+  "commons_title": "File:Place Saint Michel - Paris VI (FR75) - 2022-01-16 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_Saint_Michel_-_Paris_VI_(FR75)_-_2022-01-16_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2022-01-16",
+  "author": "Chabe01",
+  "description": "Place Saint-Michel, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "wagram1": {
+  "commons_title": "File:Avenue de Wagram, Paris, avril 2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenue_de_Wagram,_Paris,_avril_2015.jpg",
+  "license": "CC BY-SA 2.0",
+  "date": "2015-04-18",
+  "author": "Citizen59 from Tunis, Tunisie",
+  "description": "Avenue de Wagram, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "metro1": {
+  "commons_title": "File:Couloir Station Châtelet Métro Paris - Paris I (FR75) - 2026-03-10 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Couloir_Station_Ch%C3%A2telet_M%C3%A9tro_Paris_-_Paris_I_(FR75)_-_2026-03-10_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-03-10",
+  "author": "Chabe01",
+  "description": "Couloir à la station Châtelet du métro de Paris, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "stjacques1": {
+  "commons_title": "File:Paris 75004 Tour Saint-Jacques 20161030.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_75004_Tour_Saint-Jacques_20161030.jpg",
+  "license": "CC BY-SA 2.0",
+  "date": "2016-10-30",
+  "author": "Roi Roiability",
+  "description": "Paris 2016",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "faubourg1": {
+  "commons_title": "File:Rue Faubourg Saint Denis - Paris X (FR75) - 2023-06-14 - 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_Faubourg_Saint_Denis_-_Paris_X_(FR75)_-_2023-06-14_-_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2023-06-14",
+  "author": "Chabe01",
+  "description": "Rue du Faubourg-Saint-Denis, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "concorde2": {
+  "commons_title": "File:Place de la Concorde Fontaine des Fleuves-7809899 (52092905072).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_de_la_Concorde_Fontaine_des_Fleuves-7809899_(52092905072).jpg",
+  "license": "CC BY 2.0",
+  "date": "2022-05-18",
+  "author": "Michael Gaylard from Horsham, UK",
+  "description": "Place de la Concorde Fontaine des Fleuves-7809899",
+  "crop": {
+   "left_pct": 6,
+   "top_pct": 0,
+   "width_pct": 88
+  }
+ },
+ "svp1": {
+  "commons_title": "File:StVincentdePaul vue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:StVincentdePaul_vue.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2021-08-14",
+  "author": "CarlottaOlmez",
+  "description": "(place Franz Liszt)",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 28,
+   "width_pct": 100
+  }
+ },
+ "otel1": {
+  "commons_title": "File:Rue Maubeuge - Paris X (FR75) - 2026-09-04 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_Maubeuge_-_Paris_X_(FR75)_-_2026-09-04_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-09-04",
+  "author": "Chabe01",
+  "description": "Rue de Maubeuge, Paris.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "austerlitz1": {
+  "commons_title": "File:Bâtiment Principal Gare Austerlitz - Paris XIII (FR75) - 2022-01-15 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%A2timent_Principal_Gare_Austerlitz_-_Paris_XIII_(FR75)_-_2022-01-15_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2022-01-15",
+  "author": "Chabe01",
+  "description": "Bâtiment principal de la gare d'Austerlitz, Paris.",
+  "crop": {
+   "left_pct": 1,
+   "top_pct": 0,
+   "width_pct": 98
+  }
+ },
+ "samaritaine1": {
+  "commons_title": "File:La Samaritaine buildings - 2025-09-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Samaritaine_buildings_-_2025-09-02.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2025-09-02",
+  "author": "The wub",
+  "description": "La Samaritaine buildings, Paris",
+  "crop": {
+   "left_pct": 6,
+   "top_pct": 0,
+   "width_pct": 88
+  }
+ },
+ "seine0": {
+  "commons_title": "File:The Seine, Paris, ca. 1948.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Seine,_Paris,_ca._1948.jpg",
+  "license": "Public domain",
+  "date": "c. 1948",
+  "author": "Albert Tucker, State Library Victoria",
+  "description": "The Seine and the Pont Neuf, Paris.",
+  "crop": {
+   "left_pct": 4,
+   "top_pct": 0,
+   "width_pct": 91
+  }
+ },
+ "seine3": {
+  "commons_title": "File:Pont des Arts from Square du Vert-Galant, Paris 20 April 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pont_des_Arts_from_Square_du_Vert-Galant,_Paris_20_April_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2021-04-20",
+  "author": "Ilan Costica",
+  "description": "נהר הסן בפריז",
+  "crop": {
+   "left_pct": 6,
+   "top_pct": 0,
+   "width_pct": 88
+  }
+ },
+ "kitapci3": {
+  "commons_title": "File:Bouquinistes, Quai de Conti, Paris 14 August 2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bouquinistes,_Quai_de_Conti,_Paris_14_August_2015.jpg",
+  "license": "CC BY-SA 2.0",
+  "date": "2015-08-14",
+  "author": "BikerNormand from Morsan, Eure, France",
+  "description": "Bouquinistes, Quai de Conti, Paris.",
+  "crop": {
+   "left_pct": 6,
+   "top_pct": 0,
+   "width_pct": 88
+  }
+ },
+ "sacre2": {
+  "commons_title": "File:Basilica of the Sacred Heart of Montmartre, Paris (77231).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_the_Sacred_Heart_of_Montmartre,_Paris_(77231).jpg",
+  "license": "CC BY-SA 3.0",
+  "date": "2026",
+  "author": "Aliva Sahoo",
+  "description": "Basilica of the Sacred Heart of Montmartre, Paris",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "eiffel0": {
+  "commons_title": "File:Valokuvaaja Pekka Kyytinen ja nainen Eiffel-tornin edessä Pariisissa 1950 (KK5596-34.UM.199).tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Valokuvaaja_Pekka_Kyytinen_ja_nainen_Eiffel-tornin_edess%C3%A4_Pariisissa_1950_(KK5596-34.UM.199).tif",
+  "license": "CC BY 4.0",
+  "date": "1950",
+  "author": "Unknown; Pekka Kyytinen collection, Finnish Heritage Agency",
+  "description": "sisällön kuvaus: Kuvaajasta ei varmuutta",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 27,
+   "width_pct": 100
+  }
+ },
+ "eiffel1": {
+  "commons_title": "File:Eiffel Tower-2026-06-msu--.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower-2026-06-msu--.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-07-18",
+  "author": "Matthias Süßen",
+  "description": "Eiffelturm",
+  "crop": {
+   "left_pct": 3,
+   "top_pct": 0,
+   "width_pct": 93
+  }
+ },
+ "dominique1": {
+  "commons_title": "File:La tour Eiffel en 2026 58.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_tour_Eiffel_en_2026_58.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-08-27",
+  "author": "Gargarapalvin",
+  "description": "La tour Eiffel en 2026",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 18,
+   "width_pct": 100
+  }
+ },
+ "sebastopol1": {
+  "commons_title": "File:Scène de rue, Paris (Boulevard de Sébastopol ), PH14017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8ne_de_rue,_Paris_(Boulevard_de_S%C3%A9bastopol_),_PH14017.jpg",
+  "license": "CC0",
+  "date": "En 1928",
+  "author": "Anonyme, photographe",
+  "description": "Auteur(s): Anonyme, photographe Date de production: En 1928 Type(s) d'objet(s): Arts graphiques, Photographie Dénomination(s): Plaque de verre photographique, Vue stéréoscopique Lieu(x) d'exécution / réalisation: Paris Dimensions - Oeuvre: Hauteur : 5.4 cm Largeur : 11.9 cm Dimensions - Montage: Hauteur : 5.9 cm Largeur : 12.9 cm Description: Carph014017 fait partie d'un ensemble de vues stéréosco",
+  "crop": {
+   "left_pct": 1.5,
+   "top_pct": 3,
+   "width_pct": 45
+  }
+ },
+ "sebastopol2": {
+  "commons_title": "File:Boulevard Sébastopol - Paris IV (FR75) - 2026-04-18 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boulevard_S%C3%A9bastopol_-_Paris_IV_(FR75)_-_2026-04-18_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-04-18 17:38:32",
+  "author": "Chabe01",
+  "description": "Boulevard de Sébastopol, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "belleville1": {
+  "commons_title": "File:10-9 (i.e. 7)-29, inauguration de la Fondation Nelly Martyl (129 rue de Belleville, Paris, 19e arrondissement) - btv1b53218183v.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:10-9_(i.e._7)-29,_inauguration_de_la_Fondation_Nelly_Martyl_(129_rue_de_Belleville,_Paris,_19e_arrondissement)_-_btv1b53218183v.jpg",
+  "license": "Public domain",
+  "date": "1929date QS:P571,+1929-00-00T00:00:00Z/9",
+  "author": "Agence Rol",
+  "description": "Sujet : Centres de santé -- Paris (France) Paris (France) -- Arrondissement (19e) Référence bibliographique : Rol, 139342 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : 10 juillet 1929 Langue : français",
+  "crop": {
+   "left_pct": 5,
+   "top_pct": 4,
+   "width_pct": 88
+  }
+ },
+ "belleville2": {
+  "commons_title": "File:CF7925 Paris 19e et 20e rue de Belleville rwk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CF7925_Paris_19e_et_20e_rue_de_Belleville_rwk.jpg",
+  "license": "CC BY 4.0",
+  "date": "2026-08-06 16:54:59",
+  "author": "Mbzt",
+  "description": "Rue de Belleville (au niveau oriental de la rue de Romainville) - Paris 19e.",
+  "crop": {
+   "left_pct": 3.9,
+   "top_pct": 0,
+   "width_pct": 92.2
+  }
+ },
+ "barbes1": {
+  "commons_title": "File:Viaduct near Barbès–Rochechouart 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Viaduct_near_Barb%C3%A8s%E2%80%93Rochechouart_01.jpg",
+  "license": "CC BY 4.0",
+  "date": "2026-07-24 14:57:04",
+  "author": "HJ Mitchell",
+  "description": "Viaduct at Barbès–Rochechouart station on the Paris Metro",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "raspail1": {
+  "commons_title": "File:Boulevard Raspail - Paris VII (FR75) - 2026-08-09 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Raspail_-_Paris_VII_(FR75)_-_2026-08-09_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-08-09 20:21:13",
+  "author": "Chabe01",
+  "description": "Boulevard Raspail, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "orfevres1": {
+  "commons_title": "File:11-2-33, Palais de justice, rentrée des voitures cellulaires au dépôt (32 quai des Orfèvres) - btv1b53265424g.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:11-2-33,_Palais_de_justice,_rentr%C3%A9e_des_voitures_cellulaires_au_d%C3%A9p%C3%B4t_(32_quai_des_Orf%C3%A8vres)_-_btv1b53265424g.jpg",
+  "license": "Public domain",
+  "date": "1933date QS:P571,+1933-00-00T00:00:00Z/9",
+  "author": "Agence Rol. Agence photographique (commanditaire)",
+  "description": "Sujet : Véhicules de police -- Paris (France) Fourgons (véhicules) -- Paris (France) Paris (France) -- Palais de Justice Paris (France) -- Quai des Orfèvres Référence bibliographique : Rol, 169991 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : 11 février 1933 Langue : français",
+  "crop": {
+   "left_pct": 6,
+   "top_pct": 5.5,
+   "width_pct": 86
+  }
+ },
+ "orfevres2": {
+  "commons_title": "File:Quai Orfèvres - Paris I (FR75) - 2024-05-16 - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quai_Orf%C3%A8vres_-_Paris_I_(FR75)_-_2024-05-16_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2024-05-16 20:23:24",
+  "author": "Chabe01",
+  "description": "Quai des Orfèvres, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "bahce3": {
+  "commons_title": "File:Een sproeiwagen in de Jardin du Luxembourg, Bestanddeelnr 254-2149.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Een_sproeiwagen_in_de_Jardin_du_Luxembourg,_Bestanddeelnr_254-2149.jpg",
+  "license": "CC0",
+  "date": "1948",
+  "author": "Willem van de Poll",
+  "description": "Collectie / Archief : Fotocollectie Van de Poll Reportage / Serie : Jardin du Luxembourg Beschrijving : Een sproeiwagen in de Jardin du Luxembourg Datum : 1948 Locatie : Frankrijk, Parijs Trefwoorden : arbeiders, sproeiwagens, tuinen Persoonsnaam : jardin du luxembourg Fotograaf : Poll, Willem van de, [onbekend] Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (6x6) Nummer archie",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 22,
+   "width_pct": 100
+  }
+ },
+ "bahce4": {
+  "commons_title": "File:Een kind met een zeilbootje in een van de vijvers van de Jardin du Luxembourg, Bestanddeelnr 254-2135.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Een_kind_met_een_zeilbootje_in_een_van_de_vijvers_van_de_Jardin_du_Luxembourg,_Bestanddeelnr_254-2135.jpg",
+  "license": "CC0",
+  "date": "1948",
+  "author": "Willem van de Poll",
+  "description": "Collectie / Archief : Fotocollectie Van de Poll Reportage / Serie : Jardin du Luxembourg Beschrijving : Een kind met een zeilbootje in een van de vijvers van de Jardin du Luxembourg Datum : 1948 Locatie : Frankrijk, Parijs Trefwoorden : boten, kinderen, parken, spelen, vijvers Persoonsnaam : jardin du luxembourg Fotograaf : Poll, Willem van de Auteursrechthebbende : Nationaal Archief Materiaalsoor",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 15,
+   "width_pct": 100
+  }
+ },
+ "bahce5": {
+  "commons_title": "File:Jardin du Luxembourg Paris Aug 2026 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jardin_du_Luxembourg_Paris_Aug_2026_06.jpg",
+  "license": "CC BY 4.0",
+  "date": "2026-07-27 15:48:21",
+  "author": "Heidi Meudt",
+  "description": "Jardin du Luxembourg Paris Aug 2026",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "garest1": {
+  "commons_title": "File:Paris - Paris-Est - 2026-09-15 17-42-23 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Paris-Est_-_2026-09-15_17-42-23_002.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-07-18",
+  "author": "Matthias_Süßen",
+  "description": "This picture was uploaded via app \"Wiki Loves Monuments France\".",
+  "crop": {
+   "left_pct": 12.5,
+   "top_pct": 0,
+   "width_pct": 75.0
+  }
+ },
+ "bonaparte1": {
+  "commons_title": "File:Rue Bonaparte - Paris VI (FR75) - 2026-02-07 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_Bonaparte_-_Paris_VI_(FR75)_-_2026-02-07_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-02-07 17:27:52",
+  "author": "Chabe01",
+  "description": "Rue Bonaparte, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "magots3": {
+  "commons_title": "File:Les Deux Magots, 25 September 2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Les_Deux_Magots,_25_September_2019.jpg",
+  "license": "CC BY-SA 2.0",
+  "date": "2019-09-25 13:26",
+  "author": "Cheng-en Cheng from Taichung City, Taiwan",
+  "description": "Les Deux Magots, Paris, France.",
+  "crop": {
+   "left_pct": 5.5,
+   "top_pct": 0,
+   "width_pct": 88.9
+  }
+ },
+ "lyon1": {
+  "commons_title": "File:Place Louis Armand - Paris XII (FR75) - 2024-02-15 - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_Louis_Armand_-_Paris_XII_(FR75)_-_2024-02-15_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2024-02-15 17:12:13",
+  "author": "Chabe01",
+  "description": "Place Louis Armand, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "placide1": {
+  "commons_title": "File:Rue Saint Placide - Paris VI (FR75) - 2026-08-09 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_Saint_Placide_-_Paris_VI_(FR75)_-_2026-08-09_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-08-09 20:25:25",
+  "author": "Chabe01",
+  "description": "Rue Saint-Placide, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "passy1": {
+  "commons_title": "File:Place de Passy, Paris 16e 4-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_de_Passy,_Paris_16e_4-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2023-06-23 16:17:20",
+  "author": "Polymagou",
+  "description": "Place de Passy, vue depuis le croisement de la rue Bois-Le-Vent et de la rue Duban (Paris, 16e).",
+  "crop": {
+   "left_pct": 5.5,
+   "top_pct": 0,
+   "width_pct": 88.9
+  }
+ },
+ "italiens2": {
+  "commons_title": "File:9 bld des Italiens (vue sur le boulevard des Italiens depuis les bureaux de la revue sportive Armes et sports) - btv1b53224842b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:9_bld_des_Italiens_(vue_sur_le_boulevard_des_Italiens_depuis_les_bureaux_de_la_revue_sportive_Armes_et_sports)_-_btv1b53224842b.jpg",
+  "license": "Public domain",
+  "date": "1907date QS:P571,+1907-00-00T00:00:00Z/9",
+  "author": "Agence Rol. Agence photographique (commanditaire)",
+  "description": "Sujet : Paris (France) -- Boulevard des Italiens Scènes de rue -- 1870-1913 Paysages urbains -- 1870-1913 Référence bibliographique : K262793 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : .. juillet 1907 Langue : français",
+  "crop": {
+   "left_pct": 5,
+   "top_pct": 4,
+   "width_pct": 90
+  }
+ },
+ "italiens3": {
+  "commons_title": "File:Boulevard des Italiens direction Boulevard Montmartre (juillet 2025).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Boulevard_des_Italiens_direction_Boulevard_Montmartre_(juillet_2025).JPG",
+  "license": "CC BY-SA 4.0",
+  "date": "2025-07-13",
+  "author": "Florian Pépellin",
+  "description": "Sight of Boulevard des Italiens Boulevard towards Boulevard Montmartre, in Paris, France.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "depart1": {
+  "commons_title": "File:Le Depart Saint-Michel (34575733151).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_Depart_Saint-Michel_(34575733151).jpg",
+  "license": "CC BY 2.0",
+  "date": "2017-01-15 11:57",
+  "author": "Bradley Weber",
+  "description": "Le Depart Saint-Michel",
+  "crop": {
+   "left_pct": 5.5,
+   "top_pct": 0,
+   "width_pct": 88.9
+  }
+ },
+ "pigalle2": {
+  "commons_title": "File:Abbaye de Thélème - btv1b53201346k.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abbaye_de_Th%C3%A9l%C3%A8me_-_btv1b53201346k.jpg",
+  "license": "Public domain",
+  "date": "1928date QS:P571,+1928-00-00T00:00:00Z/9",
+  "author": "Agence Rol. Agence photographique (commanditaire)",
+  "description": "Sujet : Cabarets -- Paris (France) Paris (France) -- Place Pigalle Référence bibliographique : Rol, 129968 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : .. juin 1928 Langue : français",
+  "crop": {
+   "left_pct": 4,
+   "top_pct": 3,
+   "width_pct": 90
+  }
+ },
+ "pigalle3": {
+  "commons_title": "File:Avril 2026 place Pigalle à Paris.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avril_2026_place_Pigalle_%C3%A0_Paris.jpg",
+  "license": "CC0",
+  "date": "2026-04-08 14:04:10",
+  "author": "Paul de Belleville",
+  "description": "Avril 2026 place Pigalle à Paris",
+  "crop": {
+   "left_pct": 5.9,
+   "top_pct": 0,
+   "width_pct": 88.3
+  }
+ },
+ "blanche3": {
+  "commons_title": "File:Place Blanche - Paris IX (FR75) - 2025-04-24 - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_Blanche_-_Paris_IX_(FR75)_-_2025-04-24_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2025-04-24 20:05:54",
+  "author": "Chabe01",
+  "description": "Place Blanche, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "clichy1": {
+  "commons_title": "File:La Place Clichy. Fortepan 23060.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Place_Clichy._Fortepan_23060.jpg",
+  "license": "CC BY-SA 3.0",
+  "date": "1939",
+  "author": "FOTO:Fortepan — ID 23060: Adományozó/Donor: Saly Noémi.",
+  "description": "la Place Clichy.",
+  "crop": {
+   "left_pct": 0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "clichy2": {
+  "commons_title": "File:Place Clichy - Paris IX (FR75) - 2025-10-12 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_Clichy_-_Paris_IX_(FR75)_-_2025-10-12_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2025-10-12 17:05:16",
+  "author": "Chabe01",
+  "description": "Place de Clichy, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "jarry1": {
+  "commons_title": "File:Rue Jarry - Paris X (FR75) - 2021-06-25 - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_Jarry_-_Paris_X_(FR75)_-_2021-06-25_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2021-06-25 18:02:33",
+  "author": "Chabe01",
+  "description": "Rue Jarry, Paris.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "redstar1": {
+  "commons_title": "File:Stade Bauer - Saint-Ouen-sur-Seine (FR93) - 2026-11-20 - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stade_Bauer_-_Saint-Ouen-sur-Seine_(FR93)_-_2026-11-20_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-11-20 20:48:48",
+  "author": "Chabe01",
+  "description": "Stade Bauer, Saint-Ouen-sur-Seine.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "boulogne1": {
+  "commons_title": "File:2-3-28, bûcherons au bois de Boulogne (transport du bois dans une charrette) - btv1b531964449.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2-3-28,_b%C3%BBcherons_au_bois_de_Boulogne_(transport_du_bois_dans_une_charrette)_-_btv1b531964449.jpg",
+  "license": "Public domain",
+  "date": "1928date QS:P571,+1928-00-00T00:00:00Z/9",
+  "author": "Agence Rol. Agence photographique (commanditaire)",
+  "description": "Sujet : Véhicules hippomobiles -- France Bois de chauffage -- Paris (France) Travailleurs forestiers -- France Paris (France) -- Bois de Boulogne Référence bibliographique : Rol, 127116 Appartient à l’ensemble documentaire : Pho20Rol Image de presse Couverture : 02 mars 1928 Langue : français",
+  "crop": {
+   "left_pct": 5,
+   "top_pct": 3,
+   "width_pct": 88
+  }
+ },
+ "boulogne2": {
+  "commons_title": "File:Bois de Boulogne, Paris, heron.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bois_de_Boulogne,_Paris,_heron.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2022-12-02 11:53:39",
+  "author": "Gerda Arendt",
+  "description": "Bois de Boulogne, Paris, heron at the lake",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "neuilly1": {
+  "commons_title": "File:Avenue Charles Gaulle - Neuilly-sur-Seine (FR92) - 2025-07-14 - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenue_Charles_Gaulle_-_Neuilly-sur-Seine_(FR92)_-_2025-07-14_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2025-07-14 15:27:16",
+  "author": "Chabe01",
+  "description": "Avenue Charles de Gaulle, Neuilly-sur-Seine.",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "notredame1": {
+  "commons_title": "File:Paris street 1949 - 6984506477.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_street_1949_-_6984506477.jpg",
+  "license": "No restrictions",
+  "date": "2012-02-10 12:05:59",
+  "author": "Stockholm Transport Museum Commons",
+  "description": "Paris tag: Photo Nr: 2218-206 sparvagsmuseet.sl.se",
+  "crop": {
+   "left_pct": 1,
+   "top_pct": 1,
+   "width_pct": 99
+  }
+ },
+ "notredame2": {
+  "commons_title": "File:Avfärd från Paris under Notre Dames torn 1948 SLSA 1150 9558.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avf%C3%A4rd_fr%C3%A5n_Paris_under_Notre_Dames_torn_1948_SLSA_1150_9558.jpg",
+  "license": "CC BY 4.0",
+  "date": "1948date QS:P571,+1948-00-00T00:00:00Z/9",
+  "author": "Göran Schildt",
+  "description": "\"Avfärden från Paris; under Notre Dames torn.\" (Avskriven repro av 8944)",
+  "crop": {
+   "left_pct": 0.8,
+   "top_pct": 0,
+   "width_pct": 98.4
+  }
+ },
+ "notredame3": {
+  "commons_title": "File:Notre Dame de Paris, exterior, 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Paris,_exterior,_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-09-17 16:03:50",
+  "author": "Szczecinolog",
+  "description": "Notre Dame de Paris, exterior, 2026",
+  "crop": {
+   "left_pct": 0.0,
+   "top_pct": 0,
+   "width_pct": 100
+  }
+ },
+ "chien26": {
+  "commons_title": "File:Paris Bar-restaurant Au chien qui fume 54.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_Bar-restaurant_Au_chien_qui_fume_54.JPG",
+  "license": "CC BY-SA 3.0",
+  "date": "2011-11-10",
+  "author": "Reinhardhauke",
+  "description": "Bar-restaurant „Au chien qui fume“ in Paris, 33, rue du Pont-Neuf",
+  "crop": {
+   "left_pct": 5.5,
+   "top_pct": 0,
+   "width_pct": 88.9
+  }
  }
 }

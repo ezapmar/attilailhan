@@ -16,7 +16,7 @@ The poems are in copyright: show one or two lines per place, never a full text.
 
 Visits: Cloudflare Web Analytics, manual snippet at the end of `src/tpl.html`, with its own token (separate from Kaptan).
 
-Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Van de Poll (CC0), Agence Rol (public domain), Fortepan (CC BY-SA 3.0) and Commons; each card carries its own credit. Captions say "Temsilî" when the picture is not the place in the poem. The 1948 terrace is Café Capoulade (63 boulevard Saint-Michel): identified from the mirrored awning text and the Panthéon behind it.
+Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per card: period photos first, present-day photos (caption starts with "Bugün.") next, aerial view last. Rule set by the owner on 14 December 2026 for anything added from then on: a period photo must date from 1951 or earlier and show the place itself; no look-alikes. Pictures already on the site that day (1963 and 1965 ones, "Temsilî" ones) stay. Closed places get text only. The 26 Kaptan places share their photos and texts with `~/projects/kaptan`: change both. Van de Poll (CC0), Agence Rol (public domain), Fortepan (CC BY-SA 3.0) and Commons; each card carries its own credit. Captions say "Temsilî" when the picture is not the place in the poem. The 1948 terrace is Café Capoulade (63 boulevard Saint-Michel): identified from the mirrored awning text and the Panthéon behind it.
 
 ## Change and publish
 

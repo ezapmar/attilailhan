@@ -42,7 +42,7 @@ Also aligned with Kaptan: "mısraımı" (Asor) and "sacré-coeur'de". The text T
 
 ## Kaptan: present-day check, 14 December 2026
 
-Each place was checked on Google Maps and Street View that day. Not published yet.
+Each place was checked on Google Maps and Street View that day. Published the same day.
 
 | Place | Status | What is there now | Basis |
 |---|---|---|---|
@@ -66,3 +66,22 @@ Photo rule from the owner the same day, for anything added from then on: a perio
 - Closed places get text only, as asked.
 - Looked at and rejected under the rule: Willy Pragher's Paris series (30 June and 1 July 1955: Concorde fountains at night, Porte Saint-Denis, Tour Saint-Jacques, the quays); Van de Poll 1948 at the railings of the Jardin du Luxembourg (the garden, not the station); Emmy Andriesse 1951 student on a terrace (place unknown); rue Norvins "1950s" (year unknown).
 - Commons text search was often too busy; category listings worked.
+
+## attilailhan: present-day check of the other 25 Paris places, 14 December 2026
+
+The 26 shared places carry the Kaptan results above.
+
+| Place | Status | What is there now | Basis |
+|---|---|---|---|
+| Café Mahieu, 65 boulevard Saint-Michel | gone | McDonald's on the corner of rue Soufflot | Maps; the address in store directories |
+| Café Cyrano, 82 boulevard de Clichy | gone | Moulin Rouge shop | Street View August 2026; same low building as in `cyrano1` (1965) |
+| Les Deux Magots | open | same café | Maps listing |
+| Le Départ, 1 place Saint-Michel | open | Le Départ Saint-Michel | Maps listing |
+| Au Chien qui fume, both candidates | open | 33 rue du Pont-Neuf and 19 boulevard du Montparnasse | Maps listings |
+| Stade Bauer | in use | Red Star still plays there; works go on, new north stand still closed in September 2026 (StadiumDB headline) | photos of a match on 20 November 2026 |
+| Streets, squares, stations, garden, wood, cathedral | exist | unchanged in kind | dated Commons photos, 2021 to 2026 |
+
+Added period photos, all 1951 or earlier and of the place itself: `sebastopol1` 1928, `belleville1` 1929, `orfevres1` 1933, `bahce3` and `bahce4` 1948, `italiens2` 1907 (the poem's scene is the Young Turk years), `pigalle2` 1928, `clichy1` 1939, `boulogne1` 1928, `notredame1` 1949, `notredame2` 1948. The year of `notredame1` comes from its Commons title and category, not from the museum text.
+
+- No qualifying free period photo: Barbès station, boulevard Raspail, Gare de l'Est, rue Bonaparte, Les Deux Magots, Gare de Lyon, Saint-Placide, Passy, Le Départ, Place Blanche, rue Jarry, Red Star, Neuilly.
+- Rejected: a tank on boulevard Raspail in August 1944 (wrong mood, unclear rights); the 1950 "Quai de Grenelle" film set at Gare de l'Est (the station cannot be seen); the BnF advertising hoardings series, "c. 1950" (places not named, some cars are later); Arend Hendriks, Barbès 1929 (a print, not a photo).

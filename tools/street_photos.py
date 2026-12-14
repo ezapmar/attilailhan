@@ -4,6 +4,7 @@ Usage: python3 tools/street_photos.py [name ...] [--force]
 Writes site/foto/sokak-<name>.jpg (900 px wide, about 4:3). macOS only (uses sips).
 To add a photo: add an entry to the JSON (Commons title, crop in percent), run this,
 then add the caption and credit to src/sokak.js.
+Never crop with left 0 and top 0 together: sips reads that as "centre". Use 1 instead.
 """
 import json
 import re
