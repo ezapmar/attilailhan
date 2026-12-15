@@ -324,6 +324,12 @@ const SOKAK={
  ],
  "luxembourg": [
   [
+   "luxembourg2",
+   "<b>Bugün.</b> Bulvarla rue Gay-Lussac’ın köşesi. Garın girişi altta ortada, taş korkuluklu yürüyen merdivenler.",
+   "xiquinhosilva, Flickr ve Wikimedia Commons, 2017, <a href=\"https://creativecommons.org/licenses/by/2.0/deed.tr\" target=\"_blank\" rel=\"noopener\">CC BY 2.0</a>, kırpıldı.",
+   "https://commons.wikimedia.org/wiki/File:Rue_Gay-Lussac_%26_Boulevard_Saint-Michel,_27_May_2017_002.jpg"
+  ],
+  [
    "luxembourg1",
    "<b>Bugün.</b> Luxembourg istasyonunun bilet holü.",
    "Chabe01, Wikimedia Commons, 2026, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.tr\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>.",

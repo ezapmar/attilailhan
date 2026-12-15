@@ -105,3 +105,9 @@ The editing pass and reference check above went live as version 2f31ace3-9fec-4c
 ## Kaptan: player moved, 15 December 2026
 
 The Spotify player is now a small fixed box at the bottom right (open on desktop, a button on phones; it rises above the map controls while they are on screen). The band section below the map was removed and its note moved to "Fotoğraflar ve belirsizlikler". Published as version 6069058d-9f55-440c-b686-d4b82f89cfdf; the uncached live page is byte-identical to the local build.
+
+## Luxembourg station: outside view, 15 December 2026
+
+Asked for a photo of the square in front of the station rather than the ticket hall, or of the florist itself. Searched Commons (category "Gare du Luxembourg" and its entrances, text search), Europeana (open reuse) and a web search for the florist. Paris Musées and Gallica refuse scripted searches; the Paris Musées search did not load in the browser either. No period photo of the station's exterior and no record of a florist were found. "Gare du Luxembourg, objectno PK.MP.16683" on Commons is Brussels and was rejected.
+
+Added luxembourg2: corner of boulevard Saint-Michel and rue Gay-Lussac, 27 May 2017, xiquinhosilva (Flickr), CC BY 2.0, showing the station's escalator entrance, the Morris column and the corner building. Cropped around the entrance so it stays in frame at 350x250 (desktop card) and 374x205 (phone card). The ticket hall photo stays as the second photo. Browser check at both sizes: 66 dots, 130 photos, no errors.

@@ -1077,5 +1077,18 @@
    "top_pct": 0,
    "width_pct": 88.9
   }
+ },
+ "luxembourg2": {
+  "commons_title": "File:Rue Gay-Lussac & Boulevard Saint-Michel, 27 May 2017 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rue_Gay-Lussac_%26_Boulevard_Saint-Michel,_27_May_2017_002.jpg",
+  "license": "CC BY 2.0",
+  "date": "2017",
+  "author": "xiquinhosilva (Flickr)",
+  "description": "Corner of boulevard Saint-Michel and rue Gay-Lussac: the Luxembourg station entrance (escalators, right), street clock, Morris column, Librairie du Luxembourg.",
+  "crop": {
+   "left_pct": 22,
+   "top_pct": 47,
+   "width_pct": 56
+  }
  }
 }
