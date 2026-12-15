@@ -101,3 +101,7 @@ Added "Şairin sesinden": the poet reading part 1 (Spotify track 4RTVlegQHGXkLfr
 ## attilailhan: published 15 December 2026
 
 The editing pass and reference check above went live as version 2f31ace3-9fec-4c47-955d-eaacd051f103. Live page and all 127 photo files byte-identical to the local build on the first try.
+
+## Kaptan: player moved, 15 December 2026
+
+The Spotify player is now a small fixed box at the bottom right (open on desktop, a button on phones; it rises above the map controls while they are on screen). The band section below the map was removed and its note moved to "Fotoğraflar ve belirsizlikler". Published as version 6069058d-9f55-440c-b686-d4b82f89cfdf; the uncached live page is byte-identical to the local build.
