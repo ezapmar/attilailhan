@@ -113,3 +113,13 @@ Asked for a photo of the square in front of the station rather than the ticket h
 Added luxembourg2: corner of boulevard Saint-Michel and rue Gay-Lussac, 27 May 2017, xiquinhosilva (Flickr), CC BY 2.0, showing the station's escalator entrance, the Morris column and the corner building. Cropped around the entrance so it stays in frame at 350x250 (desktop card) and 374x205 (phone card). The ticket hall photo stays as the second photo. Browser check at both sizes: 66 dots, 130 photos, no errors.
 
 Published as version 11adf389-8a51-4efe-aed9-b6dade6ab547. Live page and all 128 photo files byte-identical to the local build on the first try.
+
+## Both sites: light theme and cross links, 15 December 2026
+
+The two sites share no code: attilailhan began as a copy of kaptan and the templates have drifted apart, so each change below was made in both `src/tpl.html` files.
+
+- Light theme: hard-coded colours in the page and map (land and water edges, lamp halo, legend, rain, shadows, photo counter) now come from CSS variables; `:root[data-tema=acik]` holds a cream paper palette. Dark stays the default; visitors whose system is set to light get light. A "Gündüz" button in the map controls switches it and the choice is kept in localStorage.
+- Cross links in the header next to "Kaptan'ın masası": Kaptan links to attilailhan as "Bütün şiirler", attilailhan links to Kaptan as "Yalnız "Kaptan"". On phones Kaptan's header link to the player is hidden (the player button sits at the bottom right anyway): with four links the header took two lines and the Madagaskar dot ended up under the player button.
+- Checks: `check_data.mjs` ok on both; `browser_check.js` at 1280x800 and 375x812 on both: no wrong cards, broken photos or covered controls.
+
+Published as kaptan 8f70dcdc-30a1-409d-ae14-9a38e7776b68 and attilailhan 013546a3-556a-4235-b690-e9cbe6484ba2. Both live pages byte-identical to the local builds.
