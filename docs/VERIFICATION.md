@@ -94,3 +94,6 @@ Added period photos, all 1951 or earlier and of the place itself: `sebastopol1` 
 - Photo years: every period photo is 1951 or earlier except the 1963 and 1965 photos kept by decision. The page text now says they also appear on the Seine bookstalls and Les Deux Magots cards, not only on the 1962-65 poems.
 - Dashed places in "Kaptan" match the page text (seven places).
 - Browser check at 1280x800 and 390x844: 66 dots, 129 photos, wrongCard, broken and covers empty.
+## Kaptan: Spotify embed, 15 December 2026
+
+Added "Şairin sesinden": the poet reading part 1 (Spotify track 4RTVlegQHGXkLfrSD64dY7, album An Gelir, 2006) as an embed below the map, with a header link. Published as version 3171ce98-20da-4b6f-9264-663e6bfd5b10; live page byte-identical to the local build.
