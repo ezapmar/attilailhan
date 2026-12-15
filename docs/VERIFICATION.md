@@ -97,3 +97,7 @@ Added period photos, all 1951 or earlier and of the place itself: `sebastopol1` 
 ## Kaptan: Spotify embed, 15 December 2026
 
 Added "Şairin sesinden": the poet reading part 1 (Spotify track 4RTVlegQHGXkLfrSD64dY7, album An Gelir, 2006) as an embed below the map, with a header link. Published as version 3171ce98-20da-4b6f-9264-663e6bfd5b10; live page byte-identical to the local build.
+
+## attilailhan: published 15 December 2026
+
+The editing pass and reference check above went live as version 2f31ace3-9fec-4c47-955d-eaacd051f103. Live page and all 127 photo files byte-identical to the local build on the first try.
