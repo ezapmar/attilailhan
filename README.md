@@ -28,7 +28,7 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per ca
 ## Venue fields (`D` Paris, `U` far places)
 
 `id`, `n` name, `p` [lon, lat], `v` verse lines, `o` then, `g` today, `l` links.
-- `s`: status and lamp colour. `acik` lilac, `yok` copper (closed), `belirsiz` dashed. Never store anything else here.
+- `s`: status and dot colour. `acik` lilac, `yok` copper (closed), `belirsiz` dashed. Never store anything else here.
 - `ol:1`: position is a guess, dashed ring.
 - `f`: aerial photo. `sokak`: street-level photos, filled from `src/sokak.js`. `r`: painting (Utrillo).
 - `k`: book layer. `si`: poem and book. `e`: the same place in another poem. `kenar`: outside the city, kept at the map edge.

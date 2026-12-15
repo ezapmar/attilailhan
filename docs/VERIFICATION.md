@@ -8,13 +8,13 @@ Covers attilailhan.ucer.us and kaptan.ucer.us. An outside review listed errors o
 |---|---|---|
 | Closed places look open | Our own bug: the photo list was stored in `d.s`, the field that holds the open/closed status. Kaptan had it too | Photos moved to `d.sokak`; `tools/check_data.mjs` now fails if it returns |
 | Café de l'Écluse is not an Irish pub today | Wine O'Clock is listed at 15 quai des Grands-Augustins (Mapstr, Sluurpy); the Galway pub is at number 13. French Wikipedia still says "pub irlandais" | Card text. Cabaret closed in 1975, wine bar 1978 to 2017 |
-| Depart café is in Paris | İlhan's memoir, quoted on [cahilog.com](https://www.cahilog.com/haber/atilla-ilhan-maria-missakian-anisi-siiri-hikayesi-): he met Maria Missakian there in her lunch breaks, when she worked on boulevard Saint-Michel | New lamp at 1 place Saint-Michel, dashed, because no source states the address |
+| Depart café is in Paris | İlhan's memoir, quoted on [cahilog.com](https://www.cahilog.com/haber/atilla-ilhan-maria-missakian-anisi-siiri-hikayesi-): he met Maria Missakian there in her lunch breaks, when she worked on boulevard Saint-Michel | New dot at 1 place Saint-Michel, dashed, because no source states the address |
 | Gare de l'Est, second verse | Yasak Sevişmek prints "place clichy" as part 3 of "biraz paris" | Label is now "Biraz Paris" 3 |
 | Avenue de Wagram and boulevard Raspail cut short | Paris open data: Wagram ends at place de Wagram, Raspail at place Denfert-Rochereau | Card texts |
 | Spelling of "fıskiyeler" and "cenova'ya" | İlhan's other books print "fıskiye"; names take an apostrophe elsewhere on the site | Verses |
 | Duble bira missing from the table | It is in part 4 of "Kaptan" | Product added on attilailhan (Kaptan had it) |
-| A tap opens the neighbour's card | Measured at 1280x800: 15 lamps on attilailhan, 6 on Kaptan | The lamp nearest to the pointer wins (`enYakin`) |
-| Card covers the bottom buttons | Measured at 1280x800: 21 lamps on attilailhan, 8 on Kaptan | Card height is limited above the controls (`otur`) |
+| A tap opens the neighbour's card | Measured at 1280x800: 15 dots on attilailhan, 6 on Kaptan | The dot nearest to the pointer wins (`enYakin`) |
+| Card covers the bottom buttons | Measured at 1280x800: 21 dots on attilailhan, 8 on Kaptan | Card height is limited above the controls (`otur`) |
 | Phone: no legend, no Neuilly label | Seen at 390 px on attilailhan | "İşaretler" button; places outside the city get their label first |
 
 Also aligned with Kaptan: "mısraımı" (Asor) and "sacré-coeur'de". The text Tunca supplied and art-isanat.com.tr have "mısramı" and "sacre-coeur'de", so check these two in the printed book.
@@ -85,3 +85,12 @@ Added period photos, all 1951 or earlier and of the place itself: `sebastopol1` 
 
 - No qualifying free period photo: Barbès station, boulevard Raspail, Gare de l'Est, rue Bonaparte, Les Deux Magots, Gare de Lyon, Saint-Placide, Passy, Le Départ, Place Blanche, rue Jarry, Red Star, Neuilly.
 - Rejected: a tank on boulevard Raspail in August 1944 (wrong mood, unclear rights); the 1950 "Quai de Grenelle" film set at Gare de l'Est (the station cannot be seen); the BnF advertising hoardings series, "c. 1950" (places not named, some cars are later); Arend Hendriks, Barbès 1929 (a print, not a photo).
+
+## Editing pass and reference check, 15 December 2026
+
+- Wording: the map now says "nokta" (dot) everywhere it said "lamba" (lamp), and the cards say "nokta" where they said "işaret" for the same marker. The legend button keeps the name "İşaretler". The street lamp in the Utrillo painting caption stays.
+- Editor pass: all site prose (3,034 words of cards and recipes plus the page text, poem lines excluded) went through `Writings/Editor/editor_lint.py` in the brainless vault and a manual read against its rulebook. Changes: one "X değil, Y" sentence (Boulevard des Italiens), one repeated claim (Martini-cin: the poet gives no measures, already said in the table intro), "faal" and "düşsel" replaced, Julien photo captions labelled "Bugün." like the others. Lint after the pass: no warnings.
+- References: 144 links opened. 135 answered 200. The two font preconnect hosts and one in-page anchor are not pages. Getty (2) and Bridgeman (3) refuse scripts but open in a browser with the right titles. The Granger link for the August 1952 painter at place du Châtelet now lands on a search with no such image, and Roger-Viollet refuses access, so that copyrighted-photo reference was removed from the Châtelet metro card.
+- Photo years: every period photo is 1951 or earlier except the 1963 and 1965 photos kept by decision. The page text now says they also appear on the Seine bookstalls and Les Deux Magots cards, not only on the 1962-65 poems.
+- Dashed places in "Kaptan" match the page text (seven places).
+- Browser check at 1280x800 and 390x844: 66 dots, 129 photos, wrongCard, broken and covers empty.

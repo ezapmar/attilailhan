@@ -4,7 +4,7 @@ const root = new URL('..', import.meta.url), f = p => new URL(p, root), src = p 
 const {D, U} = new Function(src('data.js') + '\n' + src('yeni.js') + '\n' + src('sokak.js') + '\nreturn {D, U}')();
 const errors = [], bad = (d, m) => errors.push(`${d.id}: ${m}`), all = [...D, ...U];
 for (const d of all) {
-  // d.s drives the lamp colour. On 14 Dec 2026 the photo list was stored in d.s and every closed place looked open.
+  // d.s drives the dot colour. On 14 Dec 2026 the photo list was stored in d.s and every closed place looked open.
   if (d.s !== undefined && !['acik', 'yok', 'belirsiz'].includes(d.s)) bad(d, `d.s must be acik, yok or belirsiz, not ${typeof d.s}`);
   if (D.includes(d) && !d.s) bad(d, 'no status');
   if (!d.v?.length || !d.n || d.p?.length !== 2) bad(d, 'name, verse or coordinates missing');

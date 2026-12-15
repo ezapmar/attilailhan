@@ -61,13 +61,13 @@ const SOKAK={
  "julien": [
   [
    "julien2",
-   "Julien’in kapısı, bugünkü hâliyle.",
+   "<b>Bugün.</b> Julien’in kapısı.",
    "Vinceloo, Wikimedia Commons, 2012, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.tr\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>, kırpıldı.",
    "https://commons.wikimedia.org/wiki/File:Restaurant_Julien.JPG"
   ],
   [
    "julien1",
-   "Salon, bugünkü hâliyle.",
+   "<b>Bugün.</b> Salon.",
    "Bouillon Julien, Wikimedia Commons, 2018, CC0.",
    "https://commons.wikimedia.org/wiki/File:Brasserie_Julien_04.jpg"
   ]

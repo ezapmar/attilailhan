@@ -1,10 +1,10 @@
 // Browser check. Serve site/ locally, paste this into the console, then run: await check()
-// Taps the centre of every lamp in both views and steps through every photo.
+// Taps the centre of every dot in both views and steps through every photo.
 // Run it at 1280x800 and 390x844. Expect wrongCard, broken and covers to be empty.
 // python's http.server lets the browser cache the page: add ?v=N to the URL after each build.
 window.check = async () => {
   const wrongCard = [], broken = [], covers = new Set(), colours = {};
-  let lamps = 0, photos = 0;
+  let dots = 0, photos = 0;
   for (const view of ['uzak', 'paris']) {
     document.querySelector(`[data-g=${view}]`).click();
     await new Promise(r => setTimeout(r, 60));
@@ -13,7 +13,7 @@ window.check = async () => {
       const at = {bubbles: true, clientX: r.x + r.width / 2, clientY: r.y + r.height / 2, pointerId: 1, button: 0, pointerType: 'touch'};
       const el = document.elementFromPoint(at.clientX, at.clientY);
       if (!el?.closest('.m')) { wrongCard.push(id + ' is covered'); continue; }
-      el.dispatchEvent(new PointerEvent('pointerdown', at)); el.dispatchEvent(new PointerEvent('pointerup', at)); lamps++;
+      el.dispatchEvent(new PointerEvent('pointerdown', at)); el.dispatchEvent(new PointerEvent('pointerup', at)); dots++;
       const open = document.querySelector('.m.on')?.dataset.id, card = document.querySelector('#kart');
       if (open !== id) wrongCard.push(`${id} opens ${open}`);
       if (view === 'paris') (colours[c.getAttribute('stroke') + (c.hasAttribute('stroke-dasharray') ? ' dashed' : '')] ??= []).push(id);
@@ -32,5 +32,5 @@ window.check = async () => {
       card.querySelector('#kapat').click();
     }
   }
-  return {width: innerWidth, pageWidth: document.documentElement.scrollWidth, lamps, photos, wrongCard, broken, covers: [...covers], colours};
+  return {width: innerWidth, pageWidth: document.documentElement.scrollWidth, dots, photos, wrongCard, broken, covers: [...covers], colours};
 };
