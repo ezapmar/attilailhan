@@ -129,3 +129,13 @@ Published as kaptan 8f70dcdc-30a1-409d-ae14-9a38e7776b68 and attilailhan 013546a
 Every place has a "Haritada gör" link with a pin icon that opens Google Maps at the place's own coordinates (`d.p`), not a name search, so closed or renamed venues still land on the right spot. Places with `ol:1` say "Haritada gör (yaklaşık)". In the map card the link sits on the line under the title, next to the poem or part label; in the "Duraklar" list it follows the O gün / Bugün block. A first version put it on its own line in the card, which made the Utrillo card (with the painting) reach the map controls at 1280x800; moving it up fixed that.
 
 Checks: `check_data.mjs` ok on both; `browser_check.js` at 1280x800 and 375x812 on both: no wrong cards, broken photos or covered controls. Published as kaptan b08630f5-fb57-443a-90b5-0cf563dcca52 and attilailhan 231249d8-493b-464a-87ed-e1e919a6b44d; both live pages byte-identical to the local builds.
+
+## Au Vieux Châtelet: open, checked again 16 December 2026
+
+Asked to double-check that the café is open. Both sites already showed it as open (`s:'acik'`); only the "Bugün" line changed.
+
+- Source 1, French company register (recherche-entreprises.api.gouv.fr, SIRENE): establishment 41235625500056, sign "AU VIEUX CHATELET", "à l'angle du 2 quai de la Mégisserie, 1 place du Châtelet", administrative state A (active), NAF 56.10A (traditional restaurant). A second, older establishment at the same address under the same sign (SIRET 44309966800024) closed on 30 September 2009; it is the previous operator, not this one.
+- Source 2, Google Maps listing at 1 place du Châtelet: shown as open with today's hours, live "busier than usual" reading, newest visitor photos two days old, and an owner post dated 6 December 2026 announcing the 31 December 2026 New Year's Eve menu.
+- TheFork, Tripadvisor and Petit Futé refused scripted fetches (HTTP 403) and were not used.
+
+New "Bugün" line: "Aynı adreste açık. İşletme 6 Aralık 2026'da 31 Aralık yılbaşı menüsünü duyurdu, resmî şirket kaydı da faal (16 Aralık 2026'da kontrol edildi)." Checks: `check_data.mjs` ok on both; `browser_check.js` at 1280x800 on both: no errors. Published as kaptan 1f5d8a7d-8233-4833-b087-30c1df7a2ac9 and attilailhan 6e7e9609-6425-4e98-9fa6-2795fb9387a8; both live pages byte-identical to the local builds.
