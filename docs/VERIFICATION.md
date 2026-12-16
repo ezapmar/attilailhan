@@ -123,3 +123,9 @@ The two sites share no code: attilailhan began as a copy of kaptan and the templ
 - Checks: `check_data.mjs` ok on both; `browser_check.js` at 1280x800 and 375x812 on both: no wrong cards, broken photos or covered controls.
 
 Published as kaptan 8f70dcdc-30a1-409d-ae14-9a38e7776b68 and attilailhan 013546a3-556a-4235-b690-e9cbe6484ba2. Both live pages byte-identical to the local builds.
+
+## Both sites: Google Maps link per place, 16 December 2026
+
+Every place has a "Haritada gör" link with a pin icon that opens Google Maps at the place's own coordinates (`d.p`), not a name search, so closed or renamed venues still land on the right spot. Places with `ol:1` say "Haritada gör (yaklaşık)". In the map card the link sits on the line under the title, next to the poem or part label; in the "Duraklar" list it follows the O gün / Bugün block. A first version put it on its own line in the card, which made the Utrillo card (with the painting) reach the map controls at 1280x800; moving it up fixed that.
+
+Checks: `check_data.mjs` ok on both; `browser_check.js` at 1280x800 and 375x812 on both: no wrong cards, broken photos or covered controls. Published as kaptan b08630f5-fb57-443a-90b5-0cf563dcca52 and attilailhan 231249d8-493b-464a-87ed-e1e919a6b44d; both live pages byte-identical to the local builds.
