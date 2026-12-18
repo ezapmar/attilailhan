@@ -1,6 +1,17 @@
 """Build site/index.html from src/ (template, venue data, map geometry)."""
 from pathlib import Path
 
+from tools import seo
+
+CFG = {
+    "url": "https://attilailhan.ucer.us/",
+    "name": "Attilâ İlhan’ın Paris’i",
+    "title": "Attilâ İlhan’ın Paris’i",
+    "description": "Attilâ İlhan’ın şiirlerindeki Paris ve Fransa. Adı geçen yerlerin dizeleri, adresleri, bugünkü durumları ve dönem fotoğrafları.",
+    "about": {"@type": "Person", "name": "Attilâ İlhan", "sameAs": "https://tr.wikipedia.org/wiki/Attil%C3%A2_%C4%B0lhan"},
+    "related": [("Kaptan haritası: yalnız “Kaptan” şiiri", "https://kaptan.ucer.us/")],
+}
+
 src = Path(__file__).parent / "src"
 html = (src / "tpl.html").read_text()
 html = html.replace("/*DATA*/", (src / "data.js").read_text())
@@ -8,5 +19,6 @@ html = html.replace("/*YENI*/", (src / "yeni.js").read_text())
 html = html.replace("/*SOKAK*/", (src / "sokak.js").read_text())
 html = html.replace("/*GEO*/", (src / "geo.json").read_text())
 out = Path(__file__).parent / "site" / "index.html"
+html = seo.apply(html, src, out.parent, CFG)
 out.write_text(html)
 print(out, len(html))

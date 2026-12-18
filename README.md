@@ -38,3 +38,8 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per ca
 - `docs/VERIFICATION.md`: what was checked on 14 December 2026, what was rejected, what is still open (both sites).
 - `docs/street-photos.json`: source, licence and crop of every street photo. `tools/street_photos.py` downloads and crops them again.
 - Local git repository, no remote.
+
+## Crawler files
+
+- `python3 build.py` writes `site/index.html`, and through `tools/seo.py` the crawler files: `site/llms.txt`, `site/sitemap.xml`, `site/robots.txt`. Needs `node`.
+- `tools/seo.py` (same file in both poem-map repos) also puts the venue list into the page as static HTML and adds JSON-LD, because LLM crawlers do not run the page script. The script overwrites that static list on load. `llms.txt` and JSON-LD carry no verse.
