@@ -31,7 +31,7 @@ Also aligned with Kaptan: "mısraımı" (Asor) and "sacré-coeur'de". The text T
 - Wagram photo inventory number `RP344-6702`. The other Henrard numbers start with `PH`, so this may be a typing error. Not confirmed on the museum page.
 - Sisler Bulvarı and Yağmur Kaçağı are quoted second-hand. Check all their verses when the books arrive.
 - Which of the two Au Chien qui fume cafés is Tiryaki Köpek, and which student café "Kaptan" means.
-- No free photograph was found of Au Vieux Châtelet, Café de l'Écluse or Dupont. Their street pictures are labelled "Temsilî".
+- No free photograph was found of Au Vieux Châtelet, Café de l'Écluse or Dupont. The street pictures of the first two are labelled "Temsilî". Dupont has no picture since 23 December 2026.
 
 ## Street-level photographs
 
@@ -50,7 +50,7 @@ Each place was checked on Google Maps and Street View that day. Published the sa
 | Julien | open | Bouillon Julien, 16 rue du Faubourg Saint-Denis | Maps listing, active |
 | La Samaritaine | open | department store | Maps listing |
 | Café de l'Écluse | gone | Wine O'Clock, bar and tapas, 15 quai des Grands-Augustins | Maps; Street View May 2025 |
-| Dupont | gone | Kilo Shop (second-hand clothes) at 25 boulevard Saint-Michel, the strongest candidate address | Maps; Street View July 2026 |
+| Dupont | gone | Hippopotamus steakhouse at 68 boulevard du Montparnasse (corner of rue du Départ), Starbucks at number 70. Rechecked 23 December 2026, see the Dupont section | Maps listing, active |
 | Tout-Va-Bien | gone | Monoprix at 15 boulevard Saint-Denis | Street View April 2026 |
 | Marivaux cinema | gone | restaurant Le Gramont at 15 boulevard des Italiens | Maps; Street View 2026 |
 | Renault, Île Seguin | gone | La Seine Musicale (opened 2017) on the island | Maps |
@@ -139,3 +139,14 @@ Asked to double-check that the café is open. Both sites already showed it as op
 - TheFork, Tripadvisor and Petit Futé refused scripted fetches (HTTP 403) and were not used.
 
 New "Bugün" line: "Aynı adreste açık. İşletme 6 Aralık 2026'da 31 Aralık yılbaşı menüsünü duyurdu, resmî şirket kaydı da faal (16 Aralık 2026'da kontrol edildi)." Checks: `check_data.mjs` ok on both; `browser_check.js` at 1280x800 on both: no errors. Published as kaptan 1f5d8a7d-8233-4833-b087-30c1df7a2ac9 and attilailhan 6e7e9609-6425-4e98-9fa6-2795fb9387a8; both live pages byte-identical to the local builds.
+
+## Dupont: moved to Montparnasse, 23 December 2026
+
+- **Which branch:** the owner reports that Attilâ İlhan names the Montparnasse Dupont himself in the "Dip Dalgası" programme published on 12 July 2009. The recording was not found online and was not heard during this check; the card cites it on the owner's word.
+- **Address around 1950:** 70 boulevard du Montparnasse. Source: the Dupont chain's own list of seven branches, dated "vers 1950", in the Paris specialised libraries ([record](https://bibliotheques-specialisees.paris.fr/in/imageReader.xhtml?id=ark%3A%2F73873%2FFRCGMSUP-751045102-EP02%2FBHPEP021828&ark=%2Fark%3A%2F73873%2FFRCGMSUP-751045102-EP02%2FBHPEP021828)). The same list has 25 boulevard Saint-Michel, the address used on the site until today.
+- **The building:** 68 and 70 boulevard du Montparnasse with 1 and 3 rue du Départ, facing the old place de Rennes. Restaurant Lavenue stood there until it failed in 1937; photographs of 1955 and 1964 show Chez Dupont on the corner ([Les Montparnos](https://blogmontparnos.paris/maison-lavenue/)). No source found gives the year Dupont opened there, so 1949 to 1950 rests on the "vers 1950" list.
+- **After Dupont:** Taverne de Maître Kanter in the 1980s, until 1994, then Hippopotamus (same blog, from readers' memories).
+- **Marker:** [2.324756, 48.843392], between the geocoded points of numbers 68 and 70 (Base Adresse Nationale). `ol:1` removed, the position is no longer a guess.
+- **Removed:** the Getty link to the 1953 Dupont-Latin photo and the "Temsilî" terrace picture `capoulade3`, which was captioned as a café on the same boulevard. The picture file stays in `site/foto/`.
+- **Not done:** `tools/ecluse_gorsel.py` in kaptan still has the old Dupont point for the Écluse drawing.
+
