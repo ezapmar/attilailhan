@@ -1,7 +1,7 @@
 // Static check of the venue data. Usage: node tools/check_data.mjs (run after build.py, before deploy)
 import {readFileSync as read, existsSync as has} from 'node:fs';
 const root = new URL('..', import.meta.url), f = p => new URL(p, root), src = p => has(f('src/' + p)) ? read(f('src/' + p), 'utf8') : '';
-const {D, U} = new Function(src('data.js') + '\n' + src('yeni.js') + '\n' + src('sokak.js') + '\nreturn {D, U}')();
+const {D, U, ROTA} = new Function(src('data.js') + '\n' + src('yeni.js') + '\n' + src('sokak.js') + '\n' + src('rota.js') + '\nreturn {D, U, ROTA: typeof ROTA === "undefined" ? [] : ROTA}')();
 const errors = [], bad = (d, m) => errors.push(`${d.id}: ${m}`), all = [...D, ...U];
 for (const d of all) {
   // d.s drives the dot colour. On 14 Dec 2026 the photo list was stored in d.s and every closed place looked open.
@@ -15,9 +15,13 @@ for (const d of all) {
   }
 }
 if (new Set(all.map(d => d.id)).size !== all.length) errors.push('duplicate id');
+for (const r of ROTA) for (const n of r.d) {
+  if (!n.t || !n.b) errors.push(`rota ${r.k}, ${n.i}: way or look text missing`);
+  for (const i of [n.i, ...(n.y || [])]) if (!D.some(d => d.id === i)) errors.push(`rota ${r.k}: no Paris place called ${i}`);
+}
 const html = read(f('site/index.html'), 'utf8');
 if ([8211, 8212].some(c => html.includes(String.fromCharCode(c)))) errors.push('en or em dash in site/index.html');
-if (['DATA', 'YENI', 'SOKAK', 'GEO'].some(k => html.includes(`/*${k}*/`))) errors.push('unfilled placeholder in site/index.html');
+if (['DATA', 'YENI', 'SOKAK', 'GEO', 'ROTA'].some(k => html.includes(`/*${k}*/`)) || html.includes('<!--ROTA')) errors.push('unfilled placeholder in site/index.html');
 console.log(`${D.length} Paris, ${U.length} far, closed: ${D.filter(d => d.s === 'yok').map(d => d.id).join(' ')}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log('ok');

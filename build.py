@@ -1,7 +1,7 @@
 """Build site/index.html from src/ (template, venue data, map geometry)."""
 from pathlib import Path
 
-from tools import seo
+from tools import rota, seo
 
 CFG = {
     "url": "https://attilailhan.ucer.us/",
@@ -17,8 +17,12 @@ html = (src / "tpl.html").read_text()
 html = html.replace("/*DATA*/", (src / "data.js").read_text())
 html = html.replace("/*YENI*/", (src / "yeni.js").read_text())
 html = html.replace("/*SOKAK*/", (src / "sokak.js").read_text())
+yuruyus = rota.walks()
+html = html.replace("/*ROTA*/", rota.script(yuruyus)).replace("<!--ROTA-MENU-->", rota.menu(yuruyus)).replace("<!--ROTA-->", rota.html(yuruyus))
 html = html.replace("/*GEO*/", (src / "geo.json").read_text())
 out = Path(__file__).parent / "site" / "index.html"
 html = seo.apply(html, src, out.parent, CFG)
 out.write_text(html)
+llms = out.parent / "llms.txt"
+llms.write_text(llms.read_text().replace("## Kaptan’ın masası", rota.llms(yuruyus) + "## Kaptan’ın masası", 1))
 print(out, len(html))

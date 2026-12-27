@@ -100,6 +100,15 @@ Durum bilgileri ve fotoğraf kaynakları sayfanın “Fotoğraflar ve belirsizli
 - **Venedik** (45.44, 12.33; hatıra ya da uğrak). Şiir: “Üç Yaşamak”, Yasak Sevişmek. Yer: Semplon yolculuğunun vardığı şehir.
 - **Ubangi-Şari** (6.5, 18.55; yalnızca hayal). Şiir: “Yaş Kırktan Yukarı”, Yasak Sevişmek. Yer: Bugünkü Orta Afrika Cumhuriyeti, o yıllarda Fransız yönetimindeydi. Yalnızca hayali kurulan bir yolculuk.
 
+## Yürüyüş rotaları
+
+Sıra ve güzergâh sitenin önerisi, şair böyle bir rota bırakmadı. Mesafeler yaklaşık.
+
+- **Sol yakanın kahveleri** (5,9 km): Dupont, Boulevard Raspail, Luxembourg Bahçesi, Luxembourg Garı, Café Mahieu, Les Deux Magots, Rue Bonaparte, Seine kitapçıları, Seine kıyısı, Café de l’Écluse, Saint-Michel, Quai des Orfèvres, Notre-Dame
+- **Kaptan’ın mahallesi** (4,1 km): Au Vieux Châtelet, Saint-Jacques Kulesi, Boulevard de Sébastopol, Tout-Va-Bien, Julien, Faubourg Saint-Denis, Rue Jarry, Gare de l’Est, Saint-Vincent-de-Paul, Kaptan’ın oteli
+- **Tepe ve üç meydan** (3,2 km): Barbès metrosu, Sacré-Cœur, Utrillo’nun bir sokağı, Place Pigalle, Café Cyrano, Place de Clichy
+- **Seine boyunca Lyon Garı’na** (2,9 km): Notre-Dame, Austerlitz Garı, Lyon Garı
+
 ## Kaptan’ın masası
 
 “Kaptan” şiirinde yenip içilenler; tarifler ve notlar sayfada.

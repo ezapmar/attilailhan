@@ -150,3 +150,12 @@ New "Bugün" line: "Aynı adreste açık. İşletme 6 Aralık 2026'da 31 Aralık
 - **Removed:** the Getty link to the 1953 Dupont-Latin photo and the "Temsilî" terrace picture `capoulade3`, which was captioned as a café on the same boulevard. The picture file stays in `site/foto/`.
 - **Not done:** `tools/ecluse_gorsel.py` in kaptan still has the old Dupont point for the Écluse drawing.
 
+## attilailhan: walking routes, 27 December 2026 (not published yet)
+
+New section "Şiirlerin izinde yürümek": three walks that join up (left bank, Kaptan's quarter, Montmartre and the three squares) and a fourth along the Seine to Gare de Lyon. All stops are places already on the map.
+
+- **What is documented and what is ours:** no source gives a route by the poet, and the page says so. Three stretches rest on his own words: rue Bonaparte from Les Deux Magots to the Seine ("Bonaparte Sokağı"), the Seine to Gare de Lyon ("Bulvardia"), and the night walk around Barbès and Rochechouart after which he wrote "Bulvardia" (his note, quoted in Işık 2006, p. 78).
+- **Lines and distances:** computed from the page's own street data, 5.9, 4.1, 3.2 and 2.9 km. Checked by eye on the street network, not walked and not compared with a routing service.
+- **Checked online:** Alliance Française at 101 boulevard Raspail; rue de Chabrol from 85 boulevard de Magenta to 98 rue La Fayette (Archives nationales); rue du Mont-Cenis runs beside Saint-Pierre and crosses rue Saint-Vincent, with steps; Pont Charles-de-Gaulle opened in 1996; Vert-Galant goes under water when the Seine is very high; Google Maps waypoint limits.
+- **From general knowledge, no source opened:** rue de Fleurus ends at the garden (the street data agrees), the steps behind the Henri IV statue, rue Houdon and rue de Steinkerque, and the garden closing before evening.
+- **Guesses kept apart:** Tiryaki Köpek and Depart are shown as neighbours, not stops, because their addresses are guesses. Rue Jarry is a stop and its text says it is an assumption. Places a walk cannot reach are listed under the routes.

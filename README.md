@@ -7,6 +7,8 @@ Interactive map of Paris and France in Attilâ İlhan's poems. Cloned on 14 Dece
 - `src/tpl.html`: page. `src/geo.json`: map geometry. `python3 build.py` writes `site/index.html`.
 - `npx wrangler deploy` publishes `site/` to the `attilailhan` Worker at attilailhan.ucer.us.
 
+- `src/rota.js`: the walking routes ("Şiirlerin izinde yürümek"): stops in order, directions, what to look at. `src/rota-yol.json`: their lines and distances, written by `tools/rota.py`.
+
 Layers: `kaptan`, `sisler` (other poems in Sisler Bulvarı), `yagmur` (Yağmur Kaçağı), `mecburum` (Ben Sana Mecburum), `biraz` (Yasak Sevişmek, 1962-65).
 
 Sources: place list and its evidence are in `~/projects/attila-ilhan/Fransa ve Paris mekanlari.md`. Sisler Bulvarı and Yağmur Kaçağı are quoted second-hand (Serhat Işık, master's thesis, Ege University, 2006); check against the books when they arrive.
@@ -20,7 +22,7 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per ca
 
 ## Change and publish
 
-1. Edit `src/`, then `python3 build.py`.
+1. Edit `src/`, then `python3 build.py`. After changing stops in `src/rota.js`, run `python3 tools/rota.py` first; the build stops if stops were added, removed or reordered without it.
 2. `node tools/check_data.mjs`: statuses, photo files, credits, dashes. Must print `ok`.
 3. Serve `site/` locally and run `tools/browser_check.js` in the console at 1280x800 and 390x844.
 4. `npx wrangler deploy`, then compare the live page with `site/index.html`.
@@ -32,6 +34,10 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per ca
 - `ol:1`: position is a guess, dashed ring.
 - `f`: aerial photo. `sokak`: street-level photos, filled from `src/sokak.js`. `r`: painting (Utrillo).
 - `k`: book layer. `si`: poem and book. `e`: the same place in another poem. `kenar`: outside the city, kept at the map edge.
+
+## Walking routes
+
+Four walks; order and streets are ours, the places are from the poems, and the page says so. `tools/rota.py` finds the shortest way over the street network in `src/geo.json`, so no routing service is needed. `u` corner points keep the line on the streets named in the text, `duz:1` draws a straight stretch through a garden or up stairs. In the map menu a walk is a filter (`r0` to `r3`) like the book layers. Verses come from the place's own `v` or `e`, never typed again in `rota.js`. Google Maps takes at most 9 stops between start and end (3 in a phone browser), so stops with `g:0` are left out of that link.
 
 ## Records
 
