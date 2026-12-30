@@ -31,7 +31,7 @@ def tarih(iso: str) -> str:
 def line(src: Path) -> str:
     """Version line at the foot of the map page."""
     v = versions(src)[0]
-    return (f'<footer class="band surum"><p><a href="/hakkinda/">Bu harita nasıl yapıldı?</a></p>'
+    return (f'<footer class="band surum"><p><a href="/hakkinda/">Bu haritayı nasıl yaptım?</a></p>'
             f'<p class="kun"><a href="/hakkinda/#surumler">Sürüm {v["s"]}</a>, {tarih(v["t"])}</p></footer>')
 
 

@@ -9,7 +9,7 @@ CFG = {
     "title": "Attilâ İlhan’ın Paris’i",
     "description": "Attilâ İlhan’ın şiirlerindeki Paris ve Fransa. Adı geçen yerlerin dizeleri, adresleri, bugünkü durumları ve dönem fotoğrafları.",
     "about": {"@type": "Person", "name": "Attilâ İlhan", "sameAs": "https://tr.wikipedia.org/wiki/Attil%C3%A2_%C4%B0lhan"},
-    "related": [("Hakkında: bu harita nasıl yapıldı, sürümler", "https://attilailhan.ucer.us/hakkinda/"), ("Kaptan haritası: yalnız “Kaptan” şiiri", "https://kaptan.ucer.us/")],
+    "related": [("Hakkında: bu haritayı nasıl yaptım, sürümler", "https://attilailhan.ucer.us/hakkinda/"), ("Kaptan haritası: yalnız “Kaptan” şiiri", "https://kaptan.ucer.us/")],
 }
 
 src = Path(__file__).parent / "src"
