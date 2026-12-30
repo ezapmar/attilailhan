@@ -160,10 +160,12 @@ New section "Şiirlerin izinde yürümek": three walks that join up (left bank, 
 - **From general knowledge, no source opened:** rue de Fleurus ends at the garden (the street data agrees), the steps behind the Henri IV statue, rue Houdon and rue de Steinkerque, and the garden closing before evening.
 - **Guesses kept apart:** Tiryaki Köpek and Depart are shown as neighbours, not stops, because their addresses are guesses. Rue Jarry is a stop and its text says it is an assumption. Places a walk cannot reach are listed under the routes.
 
-## attilailhan: about page and version numbers, 31 December 2026 (not published yet)
+## attilailhan: about page and version numbers, 31 December 2026
 
 New page `/hakkinda/`: how the map was made in nine steps, a link to Tunca's essay "Kaptan'ın İzinde" (tunca.ucer.us/writing/kaptanin-izinde/) and the version list. The map shows the version at its foot and links to the page from the header (on phones only from the foot, so the header stays on one line).
 
 - **Sources of the steps:** steps 1 and 2 and the Dupont interview come from the essay; the rest from the README, this log, the "Fotoğraflar ve belirsizlikler" text and `Fransa ve Paris mekanlari.md`.
 - **Version dates:** the numbers are new and given after the fact. Dates are the publish dates in the Worker's deployment list, in Istanbul time; 1.0 is the day of the first commit.
 - **Checks:** `check_data.mjs` ok; `browser_check.js` at 1280x800 and 390x844: 66 dots, 129 photos, wrongCard, broken and covers empty. The header links were made slightly smaller because the Neuilly card covered the new link at 1280x800.
+
+Published as version e515182d-7481-4a7e-9fd9-0abbc5c3021a; the live map, about page, llms.txt, sitemap.xml and robots.txt are byte-identical to the local build.
