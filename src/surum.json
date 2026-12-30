@@ -1,0 +1,11 @@
+[
+  {"s": "1.8", "t": "2026-12-31", "b": "Hakkında sayfası", "m": "Haritanın nasıl yapıldığını adım adım anlatan bu sayfa ve sürüm listesi eklendi."},
+  {"s": "1.7", "t": "2026-12-27", "b": "Yürüyüş rotaları", "m": "Şiirlerdeki yerlerden geçen dört yürüyüş, haritada çizgileri ve duraklarıyla."},
+  {"s": "1.6", "t": "2026-12-23", "b": "Dupont Montparnasse’a taşındı", "m": "Kahvenin hangi şube olduğu şairin kendi söyleşisinden öğrenildi, işareti 70 boulevard du Montparnasse’a alındı."},
+  {"s": "1.5", "t": "2026-12-18", "b": "Arama motorları için düz metin", "m": "Durak listesi, sayfadaki kod çalışmadan da okunabilir hâle geldi."},
+  {"s": "1.4", "t": "2026-12-16", "b": "Google Haritalar bağlantıları", "m": "Her yere “Haritada gör” bağlantısı eklendi. Au Vieux Châtelet’nin bugünkü durumu yeniden kontrol edildi."},
+  {"s": "1.3", "t": "2026-12-15", "b": "Gündüz görünümü", "m": "Açık renkli ikinci görünüm geldi, iki harita birbirine bağlandı."},
+  {"s": "1.2", "t": "2026-12-15", "b": "Metin düzeltmeleri", "m": "Bütün metinler ve kaynaklar yeniden okundu. Luxembourg durağına dışarıdan bir fotoğraf eklendi."},
+  {"s": "1.1", "t": "2026-12-14", "b": "Bugünün fotoğrafları", "m": "Paris’teki yerlere bugünkü durumları ve bugünden sokak fotoğrafları eklendi."},
+  {"s": "1.0", "t": "2026-12-14", "b": "İlk yayın", "m": "Şiirlerde adı geçen yerler, dizeleri ve dönem fotoğraflarıyla haritada."}
+]

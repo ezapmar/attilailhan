@@ -28,8 +28,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 #harita{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 #harita:active{cursor:grabbing}
 #yagmur{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.ust{position:absolute;left:max(24px,env(safe-area-inset-left));top:22px;max-width:360px;pointer-events:none;text-shadow:0 0 14px var(--bg),0 0 5px var(--bg)}
-.ust p{color:var(--ink);margin-top:8px}.ust a{pointer-events:auto;display:inline-block;padding:10px 0;font-weight:700;margin-right:18px}
+.ust{position:absolute;left:max(24px,env(safe-area-inset-left));top:22px;max-width:375px;pointer-events:none;text-shadow:0 0 14px var(--bg),0 0 5px var(--bg)}
+.ust p{color:var(--ink);margin-top:8px;max-width:360px}.ust a{pointer-events:auto;display:inline-block;padding:10px 0;font-size:15.5px;font-weight:700;margin-right:9px}
 .alt{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none}
 .grup{pointer-events:auto;display:flex;background:var(--kart);border-radius:24px;padding:0 5px}
 .grup button{padding:0 13px;border-radius:22px;color:var(--dim)}
@@ -71,8 +71,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .adim{display:grid;gap:4px;border-top:1px solid var(--st);padding-top:8px}.adim div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px}.adim button{color:var(--lila);font-weight:700;padding:0}.adim button:disabled{visibility:hidden}
 .m text.no{font-weight:700;font-size:12.5px;stroke:none;text-anchor:middle}.m .no.ters{fill:var(--bg)}
 .not{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 44px;margin-top:20px}
+.surum{padding-block:28px;border-top:1px solid var(--st)}.surum a{display:inline-block;padding:8px 0}
 @media(max-width:720px){
- .yurbas{grid-template-columns:1fr}.ust a,#ib{font-size:15.5px;margin-right:9px}#kart.yol .foto,#kart.yol .foto.sokak,#kart.yol .foto.resim{height:110px}
+ .yurbas{grid-template-columns:1fr}.ust a,#ib{font-size:15.5px;margin-right:9px}.ust .hk{display:none}#kart.yol .foto,#kart.yol .foto.sokak,#kart.yol .foto.resim{height:110px}
  #sahne{height:88svh}.ust{left:16px;top:14px;right:16px}.ust p{font-size:15.5px;max-width:300px}.isaretler{display:none;z-index:2;left:16px;right:auto;top:var(--ust,180px)}.isaretler.ac{display:grid}
  #ib{display:inline-block;pointer-events:auto;margin-left:0;color:var(--lila);font-weight:700;text-decoration:underline;text-underline-offset:3px}
  .alt{left:8px;right:8px;bottom:10px;gap:6px}.grup button{padding:0 10px}.zum{margin-left:0}
@@ -86,7 +87,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 <radialGradient id="ha"><stop offset="0" style="stop-color:var(--lila)" stop-opacity=".75"/><stop offset=".35" style="stop-color:var(--lila)" stop-opacity=".26"/><stop offset="1" style="stop-color:var(--lila)" stop-opacity="0"/></radialGradient></defs>
 <g id="dunya"></g><g id="isler"></g></svg>
 <canvas id="yagmur" aria-hidden="true"></canvas>
-<header class="ust"><h1>Attilâ İlhan’ın Paris’i</h1><p>“Kaptan”dan “Biraz Paris”e, şiirlerde adı geçen yerler. Bir noktanın üstüne gel ya da dokun, dizesi açılsın.</p><a href="#yuruyus">Yürüyüş</a><a href="#masa">Kaptan’ın masası</a><a href="https://kaptan.ucer.us/">Yalnız “Kaptan”</a><button id="ib" aria-expanded="false" aria-controls="isaretler">İşaretler</button></header>
+<header class="ust"><h1>Attilâ İlhan’ın Paris’i</h1><p>“Kaptan”dan “Biraz Paris”e, şiirlerde adı geçen yerler. Bir noktanın üstüne gel ya da dokun, dizesi açılsın.</p><a href="#yuruyus">Yürüyüş</a><a href="#masa">Kaptan’ın masası</a><a href="https://kaptan.ucer.us/">Yalnız “Kaptan”</a><a class="hk" href="/hakkinda/">Hakkında</a><button id="ib" aria-expanded="false" aria-controls="isaretler">İşaretler</button></header>
 <div class="isaretler" id="isaretler" role="group" aria-label="İşaretler">
 <span><svg viewBox="-10 -10 20 20"><circle r="6" style="fill:var(--lila)"/></svg><b id="l1">dolu nokta: bugün de var</b></span>
 <span id="l2"><svg viewBox="-10 -10 20 20"><circle r="5.5" style="fill:var(--bg);stroke:var(--bakir)" stroke-width="2"/></svg>boş nokta: artık yok</span>
@@ -120,6 +121,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 <p>“Kaptan” şiiri otelin yerini yalnızca kiliseye göre tarif ediyor. Sokağın adı Sisler Bulvarı’ndaki “La Donna e Mobili” şiirinde geçiyor: “maubeuge sokağında gelip durmuşum”. O şiir 1951 sonunda Paris’e yerleşmeyi anlatıyor. Şairin kitaba eklediği notlara dayanan <a href="https://tutuklunungunlugu.wordpress.com/2013/01/16/attila-ilhanin-parisi/" target="_blank" rel="noopener">bir inceleme</a> şiiri otobiyografik sayıyor ve iki dizeyi aynı otele bağlıyor. Sokak Gare du Nord’un yanından geçiyor.</p>
 <p>İlhan’ın başka şiirlerinde başka Paris otelleri de var. Birinde Gare de l’Est’te yoksul bir otelde kalıyor. Hotel Sénégal, <a href="https://www.ateslekarsilikveren.com/2015/02/2-mba.html" target="_blank" rel="noopener">“M’ba”</a> şiirinde Afrikalı bir eylemcinin oteli. Hotel Marbeuf, <a href="https://www.ateslekarsilikveren.com/2015/03/ortadogudan-gece-telgraflar-1.html" target="_blank" rel="noopener">“Ortadoğu’dan Gece Telgrafları”</a>nda Ebû Şükr adlı karakterle birlikte anılıyor. Şairin bu ikisinde kaldığını gösteren bir kaynak bulunamadı.</p></div></section>
 </main>
+<footer class="band surum"><p><a href="/hakkinda/">Bu harita nasıl yapıldı?</a></p><p class="kun"><a href="/hakkinda/#surumler">Sürüm 1.8</a>, 31 Aralık 2026</p></footer>
 <script>
 {
 const PM='https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-aerienne-de-paris-';

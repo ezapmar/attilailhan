@@ -27,6 +27,11 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per ca
 3. Serve `site/` locally and run `tools/browser_check.js` in the console at 1280x800 and 390x844.
 4. `npx wrangler deploy`, then compare the live page with `site/index.html`.
 
+## Versions and the about page
+
+- `src/surum.json`: the versions, newest first. For every publish that a visitor would notice, add an entry (`s` number, `t` publish date, `b` title, `m` what changed) before building. New section or feature: 1.8 to 1.9. Dates of 1.1 to 1.7 come from the Worker's deployment list, 1.0 from the first commit.
+- `src/hakkinda.html` is the about page; `tools/hakkinda.py` writes it to `site/hakkinda/index.html` and puts the version line at the foot of the map. Colours, fonts, theme script and visit counter are taken from `src/tpl.html`, place counts from the data.
+
 ## Venue fields (`D` Paris, `U` far places)
 
 `id`, `n` name, `p` [lon, lat], `v` verse lines, `o` then, `g` today, `l` links.

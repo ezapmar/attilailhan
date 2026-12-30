@@ -150,7 +150,7 @@ New "Bugün" line: "Aynı adreste açık. İşletme 6 Aralık 2026'da 31 Aralık
 - **Removed:** the Getty link to the 1953 Dupont-Latin photo and the "Temsilî" terrace picture `capoulade3`, which was captioned as a café on the same boulevard. The picture file stays in `site/foto/`.
 - **Not done:** `tools/ecluse_gorsel.py` in kaptan still has the old Dupont point for the Écluse drawing.
 
-## attilailhan: walking routes, 27 December 2026 (not published yet)
+## attilailhan: walking routes, 27 December 2026
 
 New section "Şiirlerin izinde yürümek": three walks that join up (left bank, Kaptan's quarter, Montmartre and the three squares) and a fourth along the Seine to Gare de Lyon. All stops are places already on the map.
 
@@ -159,3 +159,11 @@ New section "Şiirlerin izinde yürümek": three walks that join up (left bank, 
 - **Checked online:** Alliance Française at 101 boulevard Raspail; rue de Chabrol from 85 boulevard de Magenta to 98 rue La Fayette (Archives nationales); rue du Mont-Cenis runs beside Saint-Pierre and crosses rue Saint-Vincent, with steps; Pont Charles-de-Gaulle opened in 1996; Vert-Galant goes under water when the Seine is very high; Google Maps waypoint limits.
 - **From general knowledge, no source opened:** rue de Fleurus ends at the garden (the street data agrees), the steps behind the Henri IV statue, rue Houdon and rue de Steinkerque, and the garden closing before evening.
 - **Guesses kept apart:** Tiryaki Köpek and Depart are shown as neighbours, not stops, because their addresses are guesses. Rue Jarry is a stop and its text says it is an assumption. Places a walk cannot reach are listed under the routes.
+
+## attilailhan: about page and version numbers, 31 December 2026 (not published yet)
+
+New page `/hakkinda/`: how the map was made in nine steps, a link to Tunca's essay "Kaptan'ın İzinde" (tunca.ucer.us/writing/kaptanin-izinde/) and the version list. The map shows the version at its foot and links to the page from the header (on phones only from the foot, so the header stays on one line).
+
+- **Sources of the steps:** steps 1 and 2 and the Dupont interview come from the essay; the rest from the README, this log, the "Fotoğraflar ve belirsizlikler" text and `Fransa ve Paris mekanlari.md`.
+- **Version dates:** the numbers are new and given after the fact. Dates are the publish dates in the Worker's deployment list, in Istanbul time; 1.0 is the day of the first commit.
+- **Checks:** `check_data.mjs` ok; `browser_check.js` at 1280x800 and 390x844: 66 dots, 129 photos, wrongCard, broken and covers empty. The header links were made slightly smaller because the Neuilly card covered the new link at 1280x800.

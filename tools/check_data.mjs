@@ -20,8 +20,12 @@ for (const r of ROTA) for (const n of r.d) {
   for (const i of [n.i, ...(n.y || [])]) if (!D.some(d => d.id === i)) errors.push(`rota ${r.k}: no Paris place called ${i}`);
 }
 const html = read(f('site/index.html'), 'utf8');
+const about = read(f('site/hakkinda/index.html'), 'utf8'), {s: surum} = JSON.parse(src('surum.json'))[0];
+if ([8211, 8212].some(c => about.includes(String.fromCharCode(c)))) errors.push('en or em dash in site/hakkinda/index.html');
+if (/\{\{|<!--[A-Z]+-->|\/\*[A-Z]+\*\//.test(about)) errors.push('unfilled placeholder in site/hakkinda/index.html');
+for (const [p, h] of [['index.html', html], ['hakkinda/index.html', about]]) if (!h.toLowerCase().includes(`sürüm ${surum}`)) errors.push(`site/${p} does not show version ${surum}`);
 if ([8211, 8212].some(c => html.includes(String.fromCharCode(c)))) errors.push('en or em dash in site/index.html');
-if (['DATA', 'YENI', 'SOKAK', 'GEO', 'ROTA'].some(k => html.includes(`/*${k}*/`)) || html.includes('<!--ROTA')) errors.push('unfilled placeholder in site/index.html');
+if (['DATA', 'YENI', 'SOKAK', 'GEO', 'ROTA'].some(k => html.includes(`/*${k}*/`)) || html.includes('<!--ROTA') || html.includes('<!--SURUM')) errors.push('unfilled placeholder in site/index.html');
 console.log(`${D.length} Paris, ${U.length} far, closed: ${D.filter(d => d.s === 'yok').map(d => d.id).join(' ')}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log('ok');

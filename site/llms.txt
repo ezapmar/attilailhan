@@ -129,4 +129,5 @@ Sıra ve güzergâh sitenin önerisi, şair böyle bir rota bırakmadı. Mesafel
 
 ## İlgili
 
+- [Hakkında: bu harita nasıl yapıldı, sürümler](https://attilailhan.ucer.us/hakkinda/)
 - [Kaptan haritası: yalnız “Kaptan” şiiri](https://kaptan.ucer.us/)
