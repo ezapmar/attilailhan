@@ -169,3 +169,5 @@ New page `/hakkinda/`: how the map was made in nine steps, a link to Tunca's ess
 - **Checks:** `check_data.mjs` ok; `browser_check.js` at 1280x800 and 390x844: 66 dots, 129 photos, wrongCard, broken and covers empty. The header links were made slightly smaller because the Neuilly card covered the new link at 1280x800.
 
 Published as version e515182d-7481-4a7e-9fd9-0abbc5c3021a; the live map, about page, llms.txt, sitemap.xml and robots.txt are byte-identical to the local build.
+
+The owner asked for the first person instead of the third; the page and the version notes were rewritten and published the same day as version c4558e84-be6c-4fe1-ba39-35a1a3d508a2, live pages byte-identical to the local build.
