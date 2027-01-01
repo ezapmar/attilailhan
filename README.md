@@ -54,3 +54,7 @@ Four walks; order and streets are ours, the places are from the poems, and the p
 
 - `python3 build.py` writes `site/index.html`, and through `tools/seo.py` the crawler files: `site/llms.txt`, `site/sitemap.xml`, `site/robots.txt`. Needs `node`.
 - `tools/seo.py` (same file in both poem-map repos) also puts the venue list into the page as static HTML and adds JSON-LD, because LLM crawlers do not run the page script. The script overwrites that static list on load. `llms.txt` and JSON-LD carry no verse.
+
+## Lisans
+
+Kaynağı açık, ticari kullanıma kapalı. Kod PolyForm Noncommercial 1.0.0 (`LICENSE`), metin ve veri CC BY-NC-SA 4.0 (`LICENSE-CONTENT`). Alıntılar, fotoğraflar ve harita verisi gibi başkalarına ait içerik bu lisansların dışındadır; ayrıntı `NOTICE.md`, katkı koşulları `CONTRIBUTING.md`.
